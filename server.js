@@ -23,6 +23,10 @@ app.get("/proxy", async (req, res) => {
   }
 });
 
+app.get("/hi", async(HTMLTableRowElement, res) => {
+    res.send("hi this is a test to see if it redeployed");
+});
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
